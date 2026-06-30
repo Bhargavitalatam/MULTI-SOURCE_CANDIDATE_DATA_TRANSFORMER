@@ -1,0 +1,19 @@
+Recruiter Notes:
+
+Candidate 1: John Doe
+- Interviewed on 2026-05-12.
+- Currently lives in San Francisco, CA.
+- Has a LinkedIn profile at linkedin.com/in/johndoe.
+- Mentioned he has about 8 years of experience.
+- Strong in Python, JS, and AWS.
+- He was at Google from June 2021 to May 2025.
+- Graduated from Stanford University with a BS in CS in 2018.
+
+Candidate 2: Jane Smith
+- Interviewed on 2026-05-15.
+- Based in Seattle, Washington.
+- LinkedIn: linkedin.com/in/janesmith.
+- Around 10 years of experience in product management.
+- Certified Scrum Master (CSM).
+- Worked at Microsoft from 2019-01 to 2024-12.
+- Education: University of Washington, MBA, 2016.

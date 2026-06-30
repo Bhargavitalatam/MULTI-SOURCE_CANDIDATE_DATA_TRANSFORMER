@@ -1,0 +1,176 @@
+[
+  {
+    "full_name": "John A. Doe",
+    "primary_email": "john.doe@example.com",
+    "phone": null,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "AWS",
+      "Go",
+      "SQL",
+      "Docker"
+    ],
+    "overall_confidence": 0.6,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "headline",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence_source (recruiter_notes)"
+      },
+      {
+        "field": "location",
+        "source": "city: ats_blob.json, region: ats_blob.json, country: ats_blob.json",
+        "method": "merged_fields"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv",
+        "method": "union_merge"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_notes.txt, resume.txt",
+        "method": "merged_keys"
+      },
+      {
+        "field": "skills",
+        "source": "ats_blob.json, recruiter_notes.txt, resume.txt",
+        "method": "canonical_union_merge"
+      },
+      {
+        "field": "experience",
+        "source": "ats_blob.json, recruiter_export.csv, recruiter_notes.txt, resume.txt",
+        "method": "deduplicated_history_merge"
+      },
+      {
+        "field": "education",
+        "source": "recruiter_notes.txt, resume.txt",
+        "method": "deduplicated_edu_merge"
+      }
+    ]
+  },
+  {
+    "full_name": "Jane Smith",
+    "primary_email": "jane.smith@example.org",
+    "phone": "+15559876543",
+    "skills": [
+      "Product Management",
+      "Agile",
+      "Scrum",
+      "SQL",
+      "Jira",
+      "Tableau"
+    ],
+    "overall_confidence": 0.6,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "headline",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence_source (recruiter_notes)"
+      },
+      {
+        "field": "location",
+        "source": "city: ats_blob.json, region: ats_blob.json, country: ats_blob.json",
+        "method": "merged_fields"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv",
+        "method": "union_merge"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_export.csv",
+        "method": "union_merge"
+      },
+      {
+        "field": "links",
+        "source": "resume.txt",
+        "method": "merged_keys"
+      },
+      {
+        "field": "skills",
+        "source": "ats_blob.json, recruiter_notes.txt, resume.txt",
+        "method": "canonical_union_merge"
+      },
+      {
+        "field": "experience",
+        "source": "ats_blob.json, recruiter_export.csv, resume.txt",
+        "method": "deduplicated_history_merge"
+      },
+      {
+        "field": "education",
+        "source": "resume.txt",
+        "method": "deduplicated_edu_merge"
+      }
+    ]
+  },
+  {
+    "full_name": "SATYA BHARGAVI TALATAM",
+    "primary_email": "talatambhargavi@gmail.com",
+    "phone": "+919390244088",
+    "skills": [
+      "Python",
+      "Java",
+      "C",
+      "JavaScript",
+      "TypeScript",
+      "SQL"
+    ],
+    "overall_confidence": 0.5,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "sample.txt",
+        "method": "highest_confidence_source (resume)"
+      },
+      {
+        "field": "location",
+        "source": "country: sample.txt",
+        "method": "merged_fields"
+      },
+      {
+        "field": "emails",
+        "source": "sample.txt",
+        "method": "union_merge"
+      },
+      {
+        "field": "phones",
+        "source": "sample.txt",
+        "method": "union_merge"
+      },
+      {
+        "field": "links",
+        "source": "sample.txt",
+        "method": "merged_keys"
+      },
+      {
+        "field": "skills",
+        "source": "sample.txt",
+        "method": "canonical_union_merge"
+      }
+    ]
+  }
+]

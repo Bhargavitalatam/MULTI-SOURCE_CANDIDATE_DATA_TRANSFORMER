@@ -1,0 +1,74 @@
+SATYA BHARGAVI TALATAM 
+Kakinada, Andhra Pradesh, India | talatambhargavi@gmail.com | 9390244088 | 
+https://linkedin.com/in/satya-bhargavi-226927290 | 
+https://github.com/LinkBhargavitalatam 
+Summary 
+Computer Science undergraduate with strong foundations in Data Structures, Algorithms, DBMS, 
+Operating Systems, and Software Engineering. Experienced in Python, React, Next.js, Node.js, 
+PostgreSQL, Docker, and AWS. Interested in Generative AI, AI agents, backend engineering, cloud 
+technologies, and scalable software systems. Passionate about building reliable applications and solving 
+real-world problems. 
+Education 
+2023 — Present 
+B.Tech. (C.S.E), Aditya University 
+Percentage: 87.6% (9.41 CGPA) 
+2021 — 2023 
+Class 12th, Sri Chaitanya Junior College 
+Percentage: 97.9% 
+2018 — 2021 
+Class 10th, Sri Chaitanya Techno School 
+Percentage: 98.17% 
+Technical Skills 
+Languages: Python,python, Java, C, JavaScript, TypeScript, SQL 
+Web Technologies: HTML, CSS, Tailwind CSS, React.js, Next.js, Node.js 
+Databases: PostgreSQL 
+Tools & Platforms: Git, GitHub, Docker, AWS, VS Code 
+Projects 
+LLM-Powered Prompt Router for Intent Classification – Python and AIML                  Link        View                 
+Developed an AI-powered prompt routing system that classifies user queries and routes them to specialized 
+expert workflows using LLM-based intent detection. Implemented prompt engineering, confidence-based 
+routing, and robust error handling for reliable response generation. Built FastAPI-based interfaces and 
+structured logging for observability, and containerized the application using Docker for deployment and 
+scalability. 
+Production-Ready WebRTC Video Chat Application – Frontend Development Link View 
+Designed and developed a real-time video conferencing application supporting multi-user 
+communication through WebRTC and WebSockets, with room-based collaboration, live messaging, 
+and Dockerized deployment. 
+Double Inverted Pendulum Control using RL – ML and Data Science Link View 
+Designed a custom Gym-style reinforcement learning environment using Pymunk and Pygame. 
+Engineered observation spaces, action spaces, and reward functions for agent training. Trained a PPO 
+agent using Stable-Baselines3 to stabilize a double inverted pendulum system. Dockerized the 
+training environment for reproducibility and deployment. Evaluated agent performance through 
+simulation-based testing and iterative reward tuning. 
+EXPERIENCE: 
+1.Full Stack Intern — AIM Technologies (Apr 2024 – Jun 2024) 
+Gained hands-on experience in full-stack web development using HTML, CSS, JavaScript, and React 
+basics while learning project architecture and deployment strategies through mentor collaboration. 
+2.Student Mentor Intern 2025 – HCL GUVI (Aug 2025 – Sep 2025) 
+Mentored 40 teams during an internship with GUVI, guiding them in problem understanding and 
+structured presentation preparation through online mentoring. Evaluated final submissions, 
+submitted assessment reports on time, and received a ₹3,000 stipend for successful completion. 
+3.Front-End Development Intern — IBM SkillsBuild (Aug 2025 – Sep 2025 ) 
+Completed a front-end internship gaining deeper expertise in HTML, CSS, JavaScript, and React basics, 
+built multiple projects, and enhanced practical skills in responsive design, UI development, and 
+deployment practices. 
+Coding Profiles 
+CODECHEF: Solved 2070+ problems LEETCODE: Solved 500+ problems GFG : Solved 500+ 
+problems HACKERRANK: 3 badges and 9 certifications 
+CODING NINJAS: Solved 195+ problems 
+Achievements 
+-> Successfully qualified GATE 2026 (Graduate Aptitude Test in Engineering) in the 
+-> Computer Science & Engineering stream. 
+-> Participated in several hackathons like Adobe, Loreal, Hack2x, Civil hackathon, Tata 
+Imagination Challenge etc. 
+-> Earned multiple badges and high contest ratings across leading coding platforms. 
+Certifications 
+ Joy of Computing using Python – NPTEL IIT Ropar (Silver Badge, 80%) – August 2024 
+ Fundamentals of Deep Learning – NVIDIA 
+ Introduction to Internet of Things -NPTEL (Silver Badge,78%) – April 2025 
+ Design and Implementation of Human Computer Interfaces - NPTEL (Elite Badge,67%) - 
+October 2025 
+ HTML, CSS, JavaScript – Infosys Springboard 
+ Operating Systems – Infosys Springboard 
+ Database Management Systems – Infosys Springboard 
+ Certificate of appreciation in World Students Day-Elocution for achieving second prize. 

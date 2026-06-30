@@ -1,0 +1,410 @@
+[
+  {
+    "candidate_id": "c_001",
+    "full_name": "John A. Doe",
+    "emails": [
+      "john.doe@example.com"
+    ],
+    "phones": [],
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/johndoe",
+      "github": "https://github.com/johndoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 8,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.9,
+        "sources": [
+          "ats_blob.json",
+          "recruiter_notes.txt",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.9,
+        "sources": [
+          "ats_blob.json",
+          "recruiter_notes.txt",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.9,
+        "sources": [
+          "ats_blob.json",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.5,
+        "sources": [
+          "recruiter_notes.txt",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Go",
+        "confidence": 0.5,
+        "sources": [
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.5,
+        "sources": [
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.5,
+        "sources": [
+          "resume.txt"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Google",
+        "title": "Senior Software Engineer",
+        "start": "2021-06",
+        "end": "Present",
+        "summary": "Current position | Extracted from notes | Extracted from resume experience section"
+      },
+      {
+        "company": "Alphabet",
+        "title": "Senior Software Engineer",
+        "start": "",
+        "end": "Present",
+        "summary": "Current position"
+      },
+      {
+        "company": "Facebook",
+        "title": "Software Engineer",
+        "start": "2018-06",
+        "end": "2021-05",
+        "summary": "Extracted from resume experience section"
+      }
+    ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "BS",
+        "field": "CS",
+        "end_year": 2018
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "headline",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence_source (recruiter_notes)"
+      },
+      {
+        "field": "location",
+        "source": "city: ats_blob.json, region: ats_blob.json, country: ats_blob.json",
+        "method": "merged_fields"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv",
+        "method": "union_merge"
+      },
+      {
+        "field": "links",
+        "source": "recruiter_notes.txt, resume.txt",
+        "method": "merged_keys"
+      },
+      {
+        "field": "skills",
+        "source": "resume.txt, ats_blob.json, recruiter_notes.txt",
+        "method": "canonical_union_merge"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_export.csv, ats_blob.json, resume.txt, recruiter_notes.txt",
+        "method": "deduplicated_history_merge"
+      },
+      {
+        "field": "education",
+        "source": "resume.txt, recruiter_notes.txt",
+        "method": "deduplicated_edu_merge"
+      }
+    ],
+    "overall_confidence": 0.6
+  },
+  {
+    "candidate_id": "c_002",
+    "full_name": "Jane Smith",
+    "emails": [
+      "jane.smith@example.org"
+    ],
+    "phones": [
+      "+15559876543"
+    ],
+    "location": {
+      "city": "Seattle",
+      "region": "WA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/janesmith",
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Lead Product Manager",
+    "years_experience": 10,
+    "skills": [
+      {
+        "name": "Product Management",
+        "confidence": 0.9,
+        "sources": [
+          "ats_blob.json",
+          "recruiter_notes.txt",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Agile",
+        "confidence": 0.9,
+        "sources": [
+          "ats_blob.json",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Scrum",
+        "confidence": 0.9,
+        "sources": [
+          "ats_blob.json",
+          "recruiter_notes.txt",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.5,
+        "sources": [
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Jira",
+        "confidence": 0.5,
+        "sources": [
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Tableau",
+        "confidence": 0.5,
+        "sources": [
+          "resume.txt"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Microsoft Corp",
+        "title": "Lead Product Manager",
+        "start": "2019-01",
+        "end": "Present",
+        "summary": "Current position | Extracted from resume experience section"
+      },
+      {
+        "company": "Amazon",
+        "title": "Product Manager",
+        "start": "2016-08",
+        "end": "2018-12",
+        "summary": "Extracted from resume experience section"
+      }
+    ],
+    "education": [
+      {
+        "institution": "University of Washington",
+        "degree": "MBA",
+        "field": "",
+        "end_year": 2016
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "headline",
+        "source": "ats_blob.json",
+        "method": "highest_confidence_source (ats_json)"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence_source (recruiter_notes)"
+      },
+      {
+        "field": "location",
+        "source": "city: ats_blob.json, region: ats_blob.json, country: ats_blob.json",
+        "method": "merged_fields"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv",
+        "method": "union_merge"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_export.csv",
+        "method": "union_merge"
+      },
+      {
+        "field": "links",
+        "source": "resume.txt",
+        "method": "merged_keys"
+      },
+      {
+        "field": "skills",
+        "source": "resume.txt, ats_blob.json, recruiter_notes.txt",
+        "method": "canonical_union_merge"
+      },
+      {
+        "field": "experience",
+        "source": "recruiter_export.csv, ats_blob.json, resume.txt",
+        "method": "deduplicated_history_merge"
+      },
+      {
+        "field": "education",
+        "source": "resume.txt",
+        "method": "deduplicated_edu_merge"
+      }
+    ],
+    "overall_confidence": 0.6
+  },
+  {
+    "candidate_id": "c_003",
+    "full_name": "SATYA BHARGAVI TALATAM",
+    "emails": [
+      "talatambhargavi@gmail.com"
+    ],
+    "phones": [
+      "+919390244088"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/satya-bhargavi-226927290",
+      "github": "https://github.com/LinkBhargavitalatam",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.5,
+        "sources": [
+          "sample.txt"
+        ]
+      },
+      {
+        "name": "Java",
+        "confidence": 0.5,
+        "sources": [
+          "sample.txt"
+        ]
+      },
+      {
+        "name": "C",
+        "confidence": 0.5,
+        "sources": [
+          "sample.txt"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.5,
+        "sources": [
+          "sample.txt"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.5,
+        "sources": [
+          "sample.txt"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.5,
+        "sources": [
+          "sample.txt"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "sample.txt",
+        "method": "highest_confidence_source (resume)"
+      },
+      {
+        "field": "location",
+        "source": "country: sample.txt",
+        "method": "merged_fields"
+      },
+      {
+        "field": "emails",
+        "source": "sample.txt",
+        "method": "union_merge"
+      },
+      {
+        "field": "phones",
+        "source": "sample.txt",
+        "method": "union_merge"
+      },
+      {
+        "field": "links",
+        "source": "sample.txt",
+        "method": "merged_keys"
+      },
+      {
+        "field": "skills",
+        "source": "sample.txt",
+        "method": "canonical_union_merge"
+      }
+    ],
+    "overall_confidence": 0.5
+  }
+]

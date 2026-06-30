@@ -1,0 +1,41 @@
+JOHN DOE
+Email: john.doe@example.com
+Phone: abcd123
+GitHub: github.com/johndoe
+
+SUMMARY
+Experienced Software Engineer with 8 years of industry experience building scalable applications.
+
+EXPERIENCE
+Google - Senior Software Engineer (2021-06 to Present)
+- Led team of 5 developers on critical search ranking systems.
+Facebook - Software Engineer (2018-06 to 2021-05)
+- Maintained core ads infrastructure.
+
+EDUCATION
+Stanford University - BS in Computer Science (2014 to 2018)
+
+SKILLS
+Python, Go, JavaScript, React, SQL, AWS, Docker
+
+---
+
+JANE SMITH
+Email: jane.smith@example.org
+Phone: 555-987-6543
+LinkedIn: linkedin.com/in/janesmith
+
+SUMMARY
+Product Manager with 10 years of experience leading cross-functional teams and launching mobile apps.
+
+EXPERIENCE
+Microsoft - Lead Product Manager (2019-01 to Present)
+- Launched flagship mobile experience, reaching 10M+ DAU.
+Amazon - Product Manager (2016-08 to 2018-12)
+- Managed core checkout flow optimization.
+
+EDUCATION
+University of Washington - MBA (2014 to 2016)
+
+SKILLS
+Product Management, Agile, Scrum, SQL, Jira, Tableau

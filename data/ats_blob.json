@@ -1,0 +1,26 @@
+[
+  {
+    "first_name": "John A.",
+    "last_name": "Doe",
+    "email_address": "john.doe@example.com",
+    "phone_number": "abcd123",
+    "employer": "Alphabet",
+    "job_title": "Senior Software Engineer",
+    "skills_list": ["Python", "JavaScript", "React"],
+    "city": "San Francisco",
+    "state": "California",
+    "country_name": "United States"
+  },
+  {
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "email_address": "jane.smith@example.org",
+    "phone_number": "5559876543",
+    "employer": "Microsoft Corp",
+    "job_title": "Lead Product Manager",
+    "skills_list": ["Product Management", "Agile", "Scrum"],
+    "city": "Seattle",
+    "state": "WA",
+    "country_name": "USA"
+  }
+]
